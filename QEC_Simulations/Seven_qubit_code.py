@@ -41,8 +41,8 @@ qe2.unitary(ident3, all_qubits, label='error2')
 qc_3qx = QuantumCircuit(7)
 #initial_state = [1/np.sqrt(3), np.sqrt(2)/np.sqrt(3)] 
 #initial_state = [0,1] 
-#qc_3qx.initialize(initial_state, 3)
-# # Initialize the 0th qubit in the state `initial_state`
+#qc_3qx.initialize(initial_state, 0)
+# # Initialize the 0th qubit (the information qubit of Encoding7) in the state `initial_state`
 
 qc_3qx.barrier()
 
@@ -77,7 +77,7 @@ def measurement7(circ,nqubit,noise_model=NoiseModel(['unitary']),shots=100000):
     cr3=ClassicalRegister(nqubit, 'outcomes')
     circ.add_register(cr3)
     circ.measure(all_qubits,cr3)
-    counts=execute(qc_3qx,backend = aer_sim, noise_model=noise_model, shots=shots).result().get_counts()
+    counts=execute(circ,backend = aer_sim, noise_model=noise_model, shots=shots).result().get_counts()
     return counts
 
 qc_3qx.append(Encoding7(),all_qubits)
@@ -137,7 +137,7 @@ ancX=QuantumRegister(3, 'anc_X') ### Ancilla qubit
 qc_3qx.add_register(ancX)
 ancZ=QuantumRegister(3, 'anc_Z') ### Ancilla qubit
 qc_3qx.add_register(ancZ)
-for i in range(7,10):
+for i in range(10,13): # Hadamards on anc_Z: the X-type stabilizers use the ancilla as control
         qc_3qx.h(i)
 crX=ClassicalRegister(3, 'synd_X') ### Classical register for syndrome extraction
 crZ=ClassicalRegister(3, 'synd_Z') ### Classical register for syndrome extraction
@@ -176,11 +176,11 @@ qc_3qx.append(stab3X,[0,2,4,6,10])
 qc_3qx.append(stab2X,[1,2,5,6,11])
 qc_3qx.append(stab1X,[3,4,5,6,12]) ##Stab X goes in ancZ and then crZ
 
-for i in range(7,10):
+for i in range(10,13):
         qc_3qx.h(i)
 qc_3qx.barrier()
-#Measure the ancilla results 
-qc_3qx.measure(ancX[1],crX[1])
+#Measure the ancilla results
+qc_3qx.measure(ancX[0],crX[0])
 qc_3qx.measure(ancX[1],crX[1])
 qc_3qx.measure(ancX[2],crX[2])
 

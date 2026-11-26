@@ -1,6 +1,5 @@
 \chapter{Introduction on quantum computing}
 
-Introduction on quantum computing
 In this chapter, I will present some basic concepts of quantum computing, and they will be useful for the following chapters, where I will instead discuss the process for correcting quantum errors. In the first section, I will discuss the fundamental unit of quantum information: the Qubit. The second section deals with how we can manipulate qubits through quantum logic gates. The third section instead discusses the density matrix, which is a useful tool for representing mixed states. In the end, the fourth section is a description of what noise and decoherence of a state are. Last but not least, the concept of fidelity is presented, a measure that indicates how similar the two states are.
 
 
@@ -80,7 +79,7 @@ Thus, from the measurement of a qubit, it is possible to obtain the same amount 
 
 There is currently no preferred qubit technology, a variety of physical systems are being explored for use as qubits: the two different polarizations of a photon, as the alignment of a nuclear spin in a uniform magnetic field... 
 In contrast, bits in a classical computer are typically realized as the robust on/off states of transistor switches which are differentiated by billions of electrons.
-A shortcoming shared by all of these approaches to realize a quantum computer is that it is difficult to sufficiently isolate the qubits from the effects of external noise, meaning errors during quantum computation are inevitable, and quantum error correction codes have been developed in order to protect a qubit from the external noise. After this introduction in \ref{chap:2} I will describe how these codes work. 
+A shortcoming shared by all of these approaches to realize a quantum computer is that it is difficult to sufficiently isolate the qubits from the effects of external noise, meaning errors during quantum computation are inevitable, and quantum error correction codes have been developed in order to protect a qubit from the external noise. After this introduction, in Chapter~\ref{chap:2} I will describe how these codes work. 
 
 
 \section{Quantum gates}\label{sec:qgate}
@@ -180,8 +179,8 @@ This gate is represented by the Z pauli matrix. The associated "truth table" is:
           $\ket{0}$ & $\ket{0}$ \\
           $\ket{1}$ & -$\ket{1}$
     \end{tabular}
-    \caption{Caption}
-    \label{tab:my_label}
+    \caption{Truth table of the Z gate}
+    \label{tab:z_gate}
 \end{table}
 
 
@@ -194,7 +193,7 @@ This is a phase shifting in the space spanned by $\ket{0}$ and $\ket{1}$. Howeve
           $\ket{+}$ & $\ket{-}$
     \end{tabular}
     \caption{"Truth table" of Z-gate in the new basis}
-    \label{tab:not_gate}
+    \label{tab:z_gate_new_basis}
 \end{table}
 
 
@@ -266,8 +265,8 @@ In particular, it corresponds exactly to the change of basis matrix from the $\{
 $|1\rangle$ & $|-\rangle$ \\
 \hline
 \end{tabular}
-    \caption{Caption}
-    \label{tab:my_label}
+    \caption{Truth table of the Hadamard gate}
+    \label{tab:hadamard_gate}
 \end{table}
 
 And its matrix representation in the computational basis $\ket{0},\ket{1}$ is: 
@@ -298,7 +297,7 @@ $|1\rangle$ & $\ket{1}$ & $\ket{1}$&$\ket{0}$\\
 \hline
 \end{tabular}
     \caption{Action of the CNOT gate}
-    \label{tab:my_label}
+    \label{tab:cnot_gate}
 \end{table}
 and so does the matrix representation which, this time, is based on a 4 × 4 matrix: 
 

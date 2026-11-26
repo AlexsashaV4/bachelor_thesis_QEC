@@ -41,7 +41,7 @@ qc_3qx.draw('mpl', filename='Shor_enc.png')
 aer_sim = Aer.get_backend('aer_simulator')
 ######
 # Create a custum gate that is affected by error 
-# (in this case an identity gate on 3 qubits that might fail and apply a x error on one of the qubits)
+# (in this case an identity gate on 3 qubits that might fail and apply a z error on one of the qubits)
 ######
 ident3 = qi.Operator([  [1, 0, 0, 0, 0, 0, 0, 0],
                         [0, 1, 0, 0, 0, 0, 0, 0],
@@ -115,7 +115,7 @@ noise_model.add_all_qubit_quantum_error(phase_flip2, 'error')
 
 
 #######
-#Create the 3bi-flip error correction code 
+#Create the 3 phase-flip error correction code (back to the computational basis, then the same recovery as the bit-flip code)
 #######
 for i in range (0,qc_3qx.num_qubits):
     qc_3qx.h(i)

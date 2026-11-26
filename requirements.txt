@@ -1,0 +1,24 @@
+# Python 3.11 (3.8–3.11 work; 3.12+ is NOT supported by these Qiskit releases).
+#
+# The code uses the legacy (pre-1.0) Qiskit API: `execute`, `Aer`, `qiskit.providers.aer`,
+# `qiskit.ignis`, `IBMQ`, `c_if`. The versions below are the newest ones that still provide
+# that API, and they ship prebuilt wheels for Linux, Windows and macOS (Intel and Apple
+# Silicon), so `pip install -r requirements.txt` works natively everywhere.
+
+# --- Qiskit (last releases with the legacy API) ---
+qiskit-terra==0.24.2          # QuantumCircuit, execute, transpile, quantum_info, visualization
+qiskit-aer==0.12.2            # Aer simulators + qiskit.providers.aer.noise
+qiskit-ignis==0.7.1           # measurement-error mitigation (3qubitcode.ipynb only)
+qiskit-ibmq-provider==0.20.2  # `from qiskit import IBMQ` (imported by several files)
+setuptools<81                 # qiskit-ibmq-provider still imports pkg_resources
+
+# --- Scientific stack ---
+numpy==1.23.5
+scipy==1.15.3
+matplotlib==3.8.4
+pylatexenc==2.11              # required by QuantumCircuit.draw('mpl')
+
+# --- Notebooks ---
+jupyterlab==4.6.6
+ipykernel==7.4.0
+ipython<8.24                  # qiskit-terra 0.24's circuit drawer needs IPython's backend2gui

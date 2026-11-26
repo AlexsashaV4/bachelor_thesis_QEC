@@ -1,0 +1,25 @@
+# --- macOS ---
+.DS_Store
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- LaTeX build artifacts (QEC_Latex/) ---
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*-blx.bib
+# Built thesis lives at the repo root as Quantum_Error_Correction___QEC_Final.pdf
+QEC_Latex/main.pdf

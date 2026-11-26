@@ -1,0 +1,15 @@
+# Conda environment for the QEC simulations (native on Linux, Windows and macOS,
+# including Apple Silicon; no Rosetta needed).
+#
+#   conda env create -f environment.yml
+#   conda activate qec-thesis
+#
+# The Qiskit versions are pinned in requirements.txt (see the comments there).
+name: qec-thesis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt
