@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.11.3)  26 NOV 2026 14:25
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.11.3)  26 NOV 2026 15:14
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1162,27 +1162,27 @@ Package biblatex Warning: 'babel/polyglossia' detected but 'csquotes' missing.
 
 \@quotelevel=\count528
 \@quotereset=\count529
-(./main.aux)
+(./main.aux (./Frontmatter/titlepage.aux) (./Frontmatter/introduction.aux) (./Mainmatter/Qubits.aux) (./Mainmatter/Density_matrix.aux) (./Mainmatter/Noise_and_enviroment.aux) (./Mainmatter/Three_bit_code.aux) (./Mainmatter/Quantum_code_distance.aux) (./Mainmatter/Fault_tholerant.aux) (./Mainmatter/conclusions.aux) (./Mainmatter/Appendix.aux))
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 196.
-LaTeX Font Info:    ... okay on input line 196.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 196.
-LaTeX Font Info:    ... okay on input line 196.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 196.
-LaTeX Font Info:    ... okay on input line 196.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 196.
-LaTeX Font Info:    ... okay on input line 196.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 196.
-LaTeX Font Info:    ... okay on input line 196.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 196.
-LaTeX Font Info:    ... okay on input line 196.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 196.
-LaTeX Font Info:    ... okay on input line 196.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 196.
-LaTeX Font Info:    ... okay on input line 196.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 196.
-LaTeX Font Info:    ... okay on input line 196.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 176.
+LaTeX Font Info:    ... okay on input line 176.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 176.
+LaTeX Font Info:    ... okay on input line 176.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 176.
+LaTeX Font Info:    ... okay on input line 176.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 176.
+LaTeX Font Info:    ... okay on input line 176.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 176.
+LaTeX Font Info:    ... okay on input line 176.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 176.
+LaTeX Font Info:    ... okay on input line 176.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 176.
+LaTeX Font Info:    ... okay on input line 176.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 176.
+LaTeX Font Info:    ... okay on input line 176.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 176.
+LaTeX Font Info:    ... okay on input line 176.
 Package biblatex Info: Trying to load language 'english'...
 Package biblatex Info: ... file 'english.lbx' found.
  (/usr/local/texlive/2024/texmf-dist/tex/latex/biblatex/lbx/english.lbx
@@ -1197,12 +1197,8 @@ Package biblatex Info: Data encoding 'utf8' specified.
 \openout3 = `main-blx.bib'.
 
 Package biblatex Info: Trying to load bibliographic data...
-
-
-Package biblatex Warning: File 'main.bbl' is wrong format version - expected 3.2.
-
 Package biblatex Info: ... file 'main.bbl' found.
-(./main.bbl
+ (./main.bbl
 
 Package biblatex Warning: BibTeX reported the following issues
 (biblatex)                with 'Knill_2000':
@@ -1219,9 +1215,10 @@ Package biblatex Warning: BibTeX reported the following issues
 (biblatex)                - Invalid format of field 'month'.
 
 )
-Package biblatex Info: Reference section=0 on input line 196.
-Package biblatex Info: Reference segment=0 on input line 196.
-Package hyperref Info: Link coloring ON on input line 196.
+Package biblatex Info: Reference section=0 on input line 176.
+Package biblatex Info: Reference segment=0 on input line 176.
+Package hyperref Info: Link coloring ON on input line 176.
+ (./main.out) (./main.out)
 \@outlinefile=\write5
 \openout5 = `main.out'.
 
@@ -1246,7 +1243,7 @@ File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 )) (/usr/local/texlive/2024/texmf-dist/tex/latex/translations/translations-basic-dictionary-english.trsl
 File: translations-basic-dictionary-english.trsl (english translation file `translations-basic-dictionary')
 )
-Package translations Info: loading dictionary `translations-basic-dictionary' for `english'. on input line 196.
+Package translations Info: loading dictionary `translations-basic-dictionary' for `english'. on input line 176.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: listings package is loaded.
 Package caption Info: wrapfig package is loaded.
@@ -1322,7 +1319,7 @@ Package caption Info: End \AtBeginDocument code.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-<Frontmatter/figures/logo_unitn.png, id=31, 1204.5pt x 1204.5pt>
+<Frontmatter/figures/logo_unitn.png, id=115, 1204.5pt x 1204.5pt>
 File: Frontmatter/figures/logo_unitn.png Graphic file (type png)
 <use Frontmatter/figures/logo_unitn.png>
 Package pdftex.def Info: Frontmatter/figures/logo_unitn.png  used on input line 23.
@@ -1344,12 +1341,11 @@ Package pdftex.def Info: Frontmatter/figures/logo_unitn.png  used on input line 
 
 
 
-]
-No file main.toc.
+] (./main.toc)
 \tf@toc=\write6
 \openout6 = `main.toc'.
 
-[3] [4
+ [3] [4
 
 ]
 \openout2 = `Mainmatter/Qubits.aux'.
@@ -1360,22 +1356,15 @@ Chapter 1.
 
 
 ]
-
-LaTeX Warning: Reference `sphere:bloch' on page 2 undefined on input line 25.
-
-<Mainmatter/images/blochhh.jpg, id=64, 1284.8pt x 937.5025pt>
+<Mainmatter/images/blochhh.jpg, id=170, 1284.8pt x 937.5025pt>
 File: Mainmatter/images/blochhh.jpg Graphic file (type jpg)
 <use Mainmatter/images/blochhh.jpg>
 Package pdftex.def Info: Mainmatter/images/blochhh.jpg  used on input line 29.
 (pdftex.def)             Requested size: 321.19922pt x 234.37505pt.
-[2 <./Mainmatter/images/blochhh.jpg>]
+ [2 <./Mainmatter/images/blochhh.jpg>]
 Underfull \vbox (badness 2158) has occurred while \output is active []
 
- [3]
-
-LaTeX Warning: Reference `chap:2' on page 4 undefined on input line 82.
-
-[4]
+ [3] [4]
 Overfull \hbox (9.29755pt too wide) detected at line 121
 \OML/cmm/m/it/10.95 I \OT1/cmr/m/n/10.95 = []  \OML/cmm/m/it/10.95 ^^[[] \OT1/cmr/m/n/10.95 = \OML/cmm/m/it/10.95 X \OT1/cmr/m/n/10.95 = []  \OML/cmm/m/it/10.95 ^^[[] \OT1/cmr/m/n/10.95 = \OML/cmm/m/it/10.95 Y \OT1/cmr/m/n/10.95 = []  \OML/cmm/m/it/10.95 ^^[[] \OT1/cmr/m/n/10.95 = \OML/cmm/m/it/10.95 Z \OT1/cmr/m/n/10.95 = [] \OML/cmm/m/it/10.95 :
  []
@@ -1384,22 +1373,18 @@ Overfull \hbox (9.29755pt too wide) detected at line 121
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [5]
-<Mainmatter/images/XGATE.png, id=91, 113.52649pt x 27.74144pt>
+<Mainmatter/images/XGATE.png, id=196, 113.52649pt x 27.74144pt>
 File: Mainmatter/images/XGATE.png Graphic file (type png)
 <use Mainmatter/images/XGATE.png>
 Package pdftex.def Info: Mainmatter/images/XGATE.png  used on input line 148.
 (pdftex.def)             Requested size: 113.5262pt x 27.74136pt.
-<Mainmatter/images/ZGATE.png, id=92, 50.36137pt x 27.17238pt>
+<Mainmatter/images/ZGATE.png, id=197, 50.36137pt x 27.17238pt>
 File: Mainmatter/images/ZGATE.png Graphic file (type png)
 <use Mainmatter/images/ZGATE.png>
 Package pdftex.def Info: Mainmatter/images/ZGATE.png  used on input line 172.
 (pdftex.def)             Requested size: 50.36124pt x 27.17229pt.
-
-
-LaTeX Warning: `!h' float specifier changed to `!ht'.
-
-[6 <./Mainmatter/images/XGATE.png> <./Mainmatter/images/ZGATE.png>]
-<Mainmatter/images/Phase_shift_gate.png, id=104, 374.39874pt x 183.68625pt>
+ [6 <./Mainmatter/images/XGATE.png> <./Mainmatter/images/ZGATE.png>]
+<Mainmatter/images/Phase_shift_gate.png, id=209, 374.39874pt x 183.68625pt>
 File: Mainmatter/images/Phase_shift_gate.png Graphic file (type png)
 <use Mainmatter/images/Phase_shift_gate.png>
 Package pdftex.def Info: Mainmatter/images/Phase_shift_gate.png  used on input line 215.
@@ -1409,18 +1394,18 @@ Package pdftex.def Info: Mainmatter/images/Phase_shift_gate.png  used on input l
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 [7 <./Mainmatter/images/Phase_shift_gate.png>]
-<Mainmatter/images/Hadamard_GAte.png, id=114, 44.52856pt x 32.15161pt>
+<Mainmatter/images/Hadamard_GAte.png, id=219, 44.52856pt x 32.15161pt>
 File: Mainmatter/images/Hadamard_GAte.png Graphic file (type png)
 <use Mainmatter/images/Hadamard_GAte.png>
 Package pdftex.def Info: Mainmatter/images/Hadamard_GAte.png  used on input line 256.
 (pdftex.def)             Requested size: 44.52844pt x 32.15152pt.
-<Mainmatter/images/CNOT_gate.png, id=115, 57.04778pt x 38.55348pt>
+<Mainmatter/images/CNOT_gate.png, id=220, 57.04778pt x 38.55348pt>
 File: Mainmatter/images/CNOT_gate.png Graphic file (type png)
 <use Mainmatter/images/CNOT_gate.png>
 Package pdftex.def Info: Mainmatter/images/CNOT_gate.png  used on input line 284.
 (pdftex.def)             Requested size: 57.04762pt x 38.55338pt.
  [8 <./Mainmatter/images/Hadamard_GAte.png>]
-<Mainmatter/images/CNOT_entangled.png, id=125, 303.63437pt x 102.3825pt>
+<Mainmatter/images/CNOT_entangled.png, id=230, 303.63437pt x 102.3825pt>
 File: Mainmatter/images/CNOT_entangled.png Graphic file (type png)
 <use Mainmatter/images/CNOT_entangled.png>
 Package pdftex.def Info: Mainmatter/images/CNOT_entangled.png  used on input line 316.
@@ -1470,14 +1455,12 @@ Underfull \vbox (badness 1389) has occurred while \output is active []
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [15] [16]
-
-LaTeX Warning: Reference `fig:depchannel' on page 17 undefined on input line 86.
-
-<Mainmatter/images/Depolarizing_channel.png, id=201, 651.93562pt x 492.84125pt>
+<Mainmatter/images/Depolarizing_channel.png, id=303, 651.93562pt x 492.84125pt>
 File: Mainmatter/images/Depolarizing_channel.png Graphic file (type png)
 <use Mainmatter/images/Depolarizing_channel.png>
 Package pdftex.def Info: Mainmatter/images/Depolarizing_channel.png  used on input line 90.
 (pdftex.def)             Requested size: 325.96701pt x 246.42001pt.
+
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
@@ -1492,126 +1475,64 @@ Chapter 2.
 
 
 ]
-
-LaTeX Warning: Reference `fig:3fq' on page 20 undefined on input line 52.
-
-<Mainmatter/images/3bitflipcode.png, id=226, 1008.8892pt x 252.4632pt>
+<Mainmatter/images/3bitflipcode.png, id=327, 1008.8892pt x 252.4632pt>
 File: Mainmatter/images/3bitflipcode.png Graphic file (type png)
 <use Mainmatter/images/3bitflipcode.png>
 Package pdftex.def Info: Mainmatter/images/3bitflipcode.png  used on input line 55.
 (pdftex.def)             Requested size: 418.25368pt x 104.6624pt.
 
+
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-
-LaTeX Warning: Reference `fig:3fq' on page 20 undefined on input line 64.
-
 [20]
-
-LaTeX Warning: Reference `sec:distance' on page 21 undefined on input line 79.
-
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 [21 <./Mainmatter/images/3bitflipcode.png>]
-
-LaTeX Warning: Reference `fig:3fq' on page 22 undefined on input line 142.
-
-
-LaTeX Warning: Reference `fig:3fq' on page 22 undefined on input line 144.
-
-
 Overfull \hbox (25.56325pt too wide) in paragraph at lines 187--196
  [][] 
  []
 
-<Mainmatter/images/3phaseflipcode.png, id=240, 1303.7508pt x 311.7246pt>
+<Mainmatter/images/3phaseflipcode.png, id=345, 1303.7508pt x 311.7246pt>
 File: Mainmatter/images/3phaseflipcode.png Graphic file (type png)
 <use Mainmatter/images/3phaseflipcode.png>
 Package pdftex.def Info: Mainmatter/images/3phaseflipcode.png  used on input line 203.
 (pdftex.def)             Requested size: 418.25368pt x 100.00124pt.
 [22]
-
-LaTeX Warning: Reference `sec:qgate' on page 23 undefined on input line 210.
-
-
 Underfull \vbox (badness 1205) has occurred while \output is active []
 
  [23 <./Mainmatter/images/3phaseflipcode.png>]
-
-LaTeX Warning: Reference `fig:3phfc' on page 24 undefined on input line 220.
-
-
-LaTeX Warning: Reference `fig:fidelity3qbit' on page 24 undefined on input line 243.
-
-<Mainmatter/images/fidelity.png, id=254, 2569.6pt x 1977.3875pt>
+<Mainmatter/images/fidelity.png, id=362, 2569.6pt x 1977.3875pt>
 File: Mainmatter/images/fidelity.png Graphic file (type png)
 <use Mainmatter/images/fidelity.png>
 Package pdftex.def Info: Mainmatter/images/fidelity.png  used on input line 248.
 (pdftex.def)             Requested size: 179.89038pt x 138.43126pt.
 
+
 LaTeX Warning: `!h' float specifier changed to `!ht'.
-
-
-LaTeX Warning: Reference `fig:3fq' on page 24 undefined on input line 255.
-
-
-LaTeX Warning: Reference `fig:3phfc' on page 24 undefined on input line 255.
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [24]
-
-LaTeX Warning: Reference `fig:3fq' on page 25 undefined on input line 265.
-
-
-LaTeX Warning: Reference `item: noise' on page 25 undefined on input line 267.
-
-
-LaTeX Warning: Reference `tab:error_prob' on page 25 undefined on input line 271.
-
-
-LaTeX Warning: Reference `fig:justaftererror' on page 25 undefined on input line 271.
-
-[25 <./Mainmatter/images/fidelity.png>]
-
-LaTeX Warning: Reference `fig:justaftererror' on page 26 undefined on input line 274.
-
-<Mainmatter/images/Measure_just_after.png, id=273, 505.89pt x 361.35pt>
+ [24] [25 <./Mainmatter/images/fidelity.png>]
+<Mainmatter/images/Measure_just_after.png, id=387, 505.89pt x 361.35pt>
 File: Mainmatter/images/Measure_just_after.png Graphic file (type png)
 <use Mainmatter/images/Measure_just_after.png>
 Package pdftex.def Info: Mainmatter/images/Measure_just_after.png  used on input line 278.
 (pdftex.def)             Requested size: 354.12057pt x 252.94327pt.
-
-LaTeX Warning: Reference `fig:3fq' on page 26 undefined on input line 283.
-
-
-LaTeX Warning: Reference `fig:outcome_bitflipres' on page 26 undefined on input line 284.
-
-[26 <./Mainmatter/images/Measure_just_after.png>]
-<Mainmatter/images/outcome3bitflip.png, id=281, 1040.688pt x 624.4128pt>
+ [26 <./Mainmatter/images/Measure_just_after.png>]
+<Mainmatter/images/outcome3bitflip.png, id=397, 1040.688pt x 624.4128pt>
 File: Mainmatter/images/outcome3bitflip.png Graphic file (type png)
 <use Mainmatter/images/outcome3bitflip.png>
 Package pdftex.def Info: Mainmatter/images/outcome3bitflip.png  used on input line 287.
 (pdftex.def)             Requested size: 418.25368pt x 250.95166pt.
-
-
-LaTeX Warning: Reference `fig:outcome_bitflipres' on page 27 undefined on input line 291.
-
-[27 <./Mainmatter/images/outcome3bitflip.png>]
-
-LaTeX Warning: Reference `fig:Seno200Hz' on page 28 undefined on input line 301.
-
-
-LaTeX Warning: Reference `fig:Seno900Hz' on page 28 undefined on input line 302.
-
-<Mainmatter/images/Result_phase_justafter.png, id=291, 505.89pt x 361.35pt>
+ [27 <./Mainmatter/images/outcome3bitflip.png>]
+<Mainmatter/images/Result_phase_justafter.png, id=410, 505.89pt x 361.35pt>
 File: Mainmatter/images/Result_phase_justafter.png Graphic file (type png)
 <use Mainmatter/images/Result_phase_justafter.png>
 Package pdftex.def Info: Mainmatter/images/Result_phase_justafter.png  used on input line 305.
 (pdftex.def)             Requested size: 204.9466pt x 146.39006pt.
-<Mainmatter/images/3Phase_Results.png, id=292, 1040.688pt x 624.4128pt>
+<Mainmatter/images/3Phase_Results.png, id=411, 1040.688pt x 624.4128pt>
 File: Mainmatter/images/3Phase_Results.png Graphic file (type png)
 <use Mainmatter/images/3Phase_Results.png>
 Package pdftex.def Info: Mainmatter/images/3Phase_Results.png  used on input line 311.
@@ -1622,30 +1543,24 @@ Overfull \hbox (61.00845pt too wide) in paragraph at lines 304--315
  []
 
 
-LaTeX Warning: Reference `fig:3phfc' on page 28 undefined on input line 317.
-
-
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [28 <./Mainmatter/images/Result_phase_justafter.png> <./Mainmatter/images/3Phase_Results.png>] [29]
 Underfull \vbox (badness 1226) has occurred while \output is active []
 
  [30] [31]
-<Mainmatter/images/Syndrome_measurement_stabilizer_code.png, id=332, 496.35437pt x 200.24812pt>
+<Mainmatter/images/Syndrome_measurement_stabilizer_code.png, id=449, 496.35437pt x 200.24812pt>
 File: Mainmatter/images/Syndrome_measurement_stabilizer_code.png Graphic file (type png)
 <use Mainmatter/images/Syndrome_measurement_stabilizer_code.png>
 Package pdftex.def Info: Mainmatter/images/Syndrome_measurement_stabilizer_code.png  used on input line 460.
 (pdftex.def)             Requested size: 248.17657pt x 100.12381pt.
  [32 <./Mainmatter/images/Syndrome_measurement_stabilizer_code.png>]
-
-LaTeX Warning: Reference `fig:stab_extract' on page 33 undefined on input line 478.
-
-<Mainmatter/images/General_stab_Code.png, id=342, 825.58438pt x 379.4175pt>
+<Mainmatter/images/General_stab_Code.png, id=460, 825.58438pt x 379.4175pt>
 File: Mainmatter/images/General_stab_Code.png Graphic file (type png)
 <use Mainmatter/images/General_stab_Code.png>
 Package pdftex.def Info: Mainmatter/images/General_stab_Code.png  used on input line 481.
 (pdftex.def)             Requested size: 418.25368pt x 192.22089pt.
-[33 <./Mainmatter/images/General_stab_Code.png>] [34]
+ [33 <./Mainmatter/images/General_stab_Code.png>] [34]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 557.
@@ -1658,14 +1573,12 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Underfull \vbox (badness 2726) has occurred while \output is active []
 
  [35]
-
-LaTeX Warning: Reference `fig:Shorenc' on page 36 undefined on input line 580.
-
-<Mainmatter/images/Shor_enc.png, id=368, 313.6518pt x 450.9648pt>
+<Mainmatter/images/Shor_enc.png, id=487, 313.6518pt x 450.9648pt>
 File: Mainmatter/images/Shor_enc.png Graphic file (type png)
 <use Mainmatter/images/Shor_enc.png>
 Package pdftex.def Info: Mainmatter/images/Shor_enc.png  used on input line 583.
 (pdftex.def)             Requested size: 188.19252pt x 270.58095pt.
+
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
@@ -1677,69 +1590,44 @@ Underfull \vbox (badness 5578) has occurred while \output is active []
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 
-LaTeX Warning: Reference `tab:stab9' on page 37 undefined on input line 628.
-
-
 Underfull \vbox (badness 1406) has occurred while \output is active []
 
  [37 <./Mainmatter/images/Shor_enc.png>]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [38]
-
-LaTeX Warning: Reference `eq:stab' on page 39 undefined on input line 662.
-
-[39]
+ [38] [39]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [40]
-
-LaTeX Warning: Reference `eq:stabSteane' on page 41 undefined on input line 747.
-
-
-LaTeX Warning: Reference `fig:Steane_enc' on page 41 undefined on input line 751.
-
-<Mainmatter/images/Encoding_Seven.png, id=405, 545.8794pt x 357.9774pt>
+<Mainmatter/images/Encoding_Seven.png, id=526, 545.8794pt x 357.9774pt>
 File: Mainmatter/images/Encoding_Seven.png Graphic file (type png)
 <use Mainmatter/images/Encoding_Seven.png>
 Package pdftex.def Info: Mainmatter/images/Encoding_Seven.png  used on input line 754.
 (pdftex.def)             Requested size: 272.93903pt x 178.98825pt.
 
+
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-
-LaTeX Warning: Reference `fig:stab_extract' on page 41 undefined on input line 762.
-
 [41]
-
-LaTeX Warning: Reference `fig:Xerror_Steane' on page 42 undefined on input line 769.
-
-<Mainmatter/images/7qubit_Xerrors.png, id=412, 1040.688pt x 624.4128pt>
+<Mainmatter/images/7qubit_Xerrors.png, id=535, 1040.688pt x 624.4128pt>
 File: Mainmatter/images/7qubit_Xerrors.png Graphic file (type png)
 <use Mainmatter/images/7qubit_Xerrors.png>
 Package pdftex.def Info: Mainmatter/images/7qubit_Xerrors.png  used on input line 772.
 (pdftex.def)             Requested size: 418.25368pt x 250.95166pt.
 
+
 LaTeX Warning: `!h' float specifier changed to `!ht'.
-
-
-LaTeX Warning: Reference `fig:Xerror_Steane' on page 42 undefined on input line 778.
 
 
 Underfull \vbox (badness 1796) has occurred while \output is active []
 
  [42 <./Mainmatter/images/Encoding_Seven.png>] [43 <./Mainmatter/images/7qubit_Xerrors.png>]
-
-LaTeX Warning: Reference `Hamming' on page 44 undefined on input line 808.
-
-
-LaTeX Warning: Reference `fig:hammingbound' on page 44 undefined on input line 819.
-
-<Mainmatter/images/hamming_bound.png, id=428, 579.16376pt x 388.45125pt>
+<Mainmatter/images/hamming_bound.png, id=552, 579.16376pt x 388.45125pt>
 File: Mainmatter/images/hamming_bound.png Graphic file (type png)
 <use Mainmatter/images/hamming_bound.png>
 Package pdftex.def Info: Mainmatter/images/hamming_bound.png  used on input line 823.
 (pdftex.def)             Requested size: 405.41187pt x 271.914pt.
+
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
@@ -1759,70 +1647,44 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 ]
 Chapter 3.
-
-LaTeX Warning: Reference `fig:CNOT_prop' on page 47 undefined on input line 28.
-
 [47]
-<Mainmatter/images/XCNOT.png, id=455, 328.22626pt x 191.71625pt>
+<Mainmatter/images/XCNOT.png, id=578, 328.22626pt x 191.71625pt>
 File: Mainmatter/images/XCNOT.png Graphic file (type png)
 <use Mainmatter/images/XCNOT.png>
 Package pdftex.def Info: Mainmatter/images/XCNOT.png  used on input line 34.
 (pdftex.def)             Requested size: 164.11272pt x 95.85788pt.
-
-
-LaTeX Warning: Reference `fig:CNOT_prop2' on page 48 undefined on input line 39.
-
-<Mainmatter/images/ZCNOT.png, id=456, 340.27126pt x 210.7875pt>
+<Mainmatter/images/ZCNOT.png, id=580, 340.27126pt x 210.7875pt>
 File: Mainmatter/images/ZCNOT.png Graphic file (type png)
 <use Mainmatter/images/ZCNOT.png>
 Package pdftex.def Info: Mainmatter/images/ZCNOT.png  used on input line 43.
 (pdftex.def)             Requested size: 170.13521pt x 105.3935pt.
-[48 <./Mainmatter/images/XCNOT.png> <./Mainmatter/images/ZCNOT.png>]
-
-LaTeX Warning: Reference `eq:stabSteane' on page 49 undefined on input line 97.
-
-[49]
-
-LaTeX Warning: Reference `fig:logHada' on page 50 undefined on input line 100.
-
-<Mainmatter/images/LogicalHadamard.png, id=474, 585.18625pt x 420.57124pt>
+ [48 <./Mainmatter/images/XCNOT.png> <./Mainmatter/images/ZCNOT.png>] [49]
+<Mainmatter/images/LogicalHadamard.png, id=600, 585.18625pt x 420.57124pt>
 File: Mainmatter/images/LogicalHadamard.png Graphic file (type png)
 <use Mainmatter/images/LogicalHadamard.png>
 Package pdftex.def Info: Mainmatter/images/LogicalHadamard.png  used on input line 103.
 (pdftex.def)             Requested size: 292.5924pt x 210.28511pt.
-
-LaTeX Warning: Reference `eq:spread' on page 50 undefined on input line 108.
-
-[50 <./Mainmatter/images/LogicalHadamard.png>]
-
-LaTeX Warning: Reference `fig:TransCNOT' on page 51 undefined on input line 137.
-
-<Mainmatter/images/Transversal_CNOT.png, id=482, 604.2575pt x 428.09938pt>
+ [50 <./Mainmatter/images/LogicalHadamard.png>]
+<Mainmatter/images/Transversal_CNOT.png, id=610, 604.2575pt x 428.09938pt>
 File: Mainmatter/images/Transversal_CNOT.png Graphic file (type png)
 <use Mainmatter/images/Transversal_CNOT.png>
 Package pdftex.def Info: Mainmatter/images/Transversal_CNOT.png  used on input line 140.
 (pdftex.def)             Requested size: 302.128pt x 214.04916pt.
 
+
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 [51]
-<Mainmatter/images/teleportation_fault.png, id=492, 931.98187pt x 193.72375pt>
+<Mainmatter/images/teleportation_fault.png, id=621, 931.98187pt x 193.72375pt>
 File: Mainmatter/images/teleportation_fault.png Graphic file (type png)
 <use Mainmatter/images/teleportation_fault.png>
 Package pdftex.def Info: Mainmatter/images/teleportation_fault.png  used on input line 174.
 (pdftex.def)             Requested size: 418.25368pt x 86.93839pt.
-
-
-LaTeX Warning: Reference `fig:fault_teleport' on page 52 undefined on input line 181.
-
-[52 <./Mainmatter/images/Transversal_CNOT.png> <./Mainmatter/images/teleportation_fault.png>]
+ [52 <./Mainmatter/images/Transversal_CNOT.png> <./Mainmatter/images/teleportation_fault.png>]
 Underfull \vbox (badness 5036) has occurred while \output is active []
 
  [53]
-
-LaTeX Warning: Reference `fig:codeconc' on page 54 undefined on input line 236.
-
-<Mainmatter/images/concatenation.png, id=508, 851.18pt x 600.2425pt>
+<Mainmatter/images/concatenation.png, id=638, 851.18pt x 600.2425pt>
 File: Mainmatter/images/concatenation.png Graphic file (type png)
 <use Mainmatter/images/concatenation.png>
 Package pdftex.def Info: Mainmatter/images/concatenation.png  used on input line 239.
@@ -1841,11 +1703,7 @@ Underfull \vbox (badness 5417) has occurred while \output is active []
  [55 <./Mainmatter/images/concatenation.png>]
 Underfull \vbox (badness 6063) has occurred while \output is active []
 
- [56]
-
-LaTeX Warning: Reference `eq:plesscp' on page 57 undefined on input line 300.
-
-) [57]
+ [56]) [57]
 \openout2 = `Mainmatter/conclusions.aux'.
 
  (./Mainmatter/conclusions.tex [58
@@ -1865,7 +1723,7 @@ Chapter 4.
  (./Mainmatter/Appendix.tex [62
 
 ]
-<Mainmatter/images/teleportation-circuit.png, id=567, 543.02875pt x 252.945pt>
+<Mainmatter/images/teleportation-circuit.png, id=696, 543.02875pt x 252.945pt>
 File: Mainmatter/images/teleportation-circuit.png Graphic file (type png)
 <use Mainmatter/images/teleportation-circuit.png>
 Package pdftex.def Info: Mainmatter/images/teleportation-circuit.png  used on input line 49.
@@ -1875,25 +1733,12 @@ Package pdftex.def Info: Mainmatter/images/teleportation-circuit.png  used on in
 
 
 ]
-/Users/sasha/Desktop/bachelor_thesis_QEC/QEC_Latex/main.tex:221: Misplaced alignment tab character &.
-&->&
-    
-l.221 \end
-          {document}
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-
-Overfull \hbox (8.71942pt too wide) in paragraph at lines 221--221
+Overfull \hbox (8.71942pt too wide) in paragraph at lines 201--201
 []\OT1/cmr/m/n/10.95 Daniel Gottes-man. \OT1/cmr/m/it/10.95 An In-tro-duc-tion to Quan-tum Er-ror Cor-rec-tion and Fault-Tolerant
  []
 
 [65]
-Overfull \hbox (72.90553pt too wide) in paragraph at lines 221--221
+Overfull \hbox (72.90553pt too wide) in paragraph at lines 201--201
 \OT1/cmr/m/it/10.95 sian Math-e-mat-i-cal Sur-veys \OT1/cmr/m/n/10.95 52.6 (1997), pp. 1191{1249. \OT1/cmr/m/sc/10.95 doi\OT1/cmr/m/n/10.95 : [][]$\OT1/cmtt/m/n/10.95 10 . 1070 / rm1997v052n06abeh002155$[][]\OT1/cmr/m/n/10.95 .
  []
 
@@ -1906,17 +1751,8 @@ L3 programming layer <2024-02-20>
 
 LaTeX Warning: There were undefined references.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package rerunfilecheck Warning: File `main.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `main.out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  B5A02026C8F5797548CF92D308BEA010;4179.
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: B5A02026C8F5797548CF92D308BEA010;4179.
 
 Package biblatex Warning: Please (re)run BibTeX on the file(s):
 (biblatex)                main
@@ -1927,18 +1763,18 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 60527 strings out of 474116
- 1414963 string characters out of 5743682
- 2389459 words of memory out of 5000000
- 81924 multiletter control sequences out of 15000+600000
+ 60590 strings out of 474116
+ 1416256 string characters out of 5743682
+ 2424996 words of memory out of 5000000
+ 81961 multiletter control sequences out of 15000+600000
  575820 words of font info for 102 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 117i,17n,121p,1934b,2106s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 117i,17n,121p,1934b,2108s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex8.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsl10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on main.pdf (70 pages, 2002415 bytes).
+Output written on main.pdf (70 pages, 2009119 bytes).
 PDF statistics:
- 781 PDF objects out of 1000 (max. 8388607)
- 574 compressed objects within 6 object streams
+ 912 PDF objects out of 1000 (max. 8388607)
+ 703 compressed objects within 8 object streams
  199 named destinations out of 1000 (max. 500000)
- 254 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 422 words of extra memory for PDF output out of 10000 (max. 10000000)
 

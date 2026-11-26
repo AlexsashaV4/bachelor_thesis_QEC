@@ -1,5 +1,5 @@
 % $ biblatex auxiliary file $
-% $ biblatex bbl format version 3.1 $
+% $ biblatex bbl format version 3.2 $
 % Do not modify the above lines!
 %
 % This is an auxiliary file used by the 'biblatex' package.
@@ -63,8 +63,7 @@
     \verb 10.1017/CBO9780511976667
     \endverb
     \field{series}{Cambridge Library Collection}
-    \field{title}{Quantum Computation and Quantum Information: 10th Anniversary
-  Edition}
+    \field{title}{Quantum Computation and Quantum Information: 10th Anniversary Edition}
     \field{year}{2010}
   \endentry
 
@@ -74,8 +73,7 @@
          family={Hauke},
          familyi={H\bibinitperiod},
          given={Philipp Hans\bibnamedelima Juergen},
-         giveni={P\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim
-  J\bibinitperiod},
+         giveni={P\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim J\bibinitperiod},
       }}%
     }
     \list{publisher}{1}{%
@@ -1779,8 +1777,7 @@
          family={Redondo},
          familyi={R\bibinitperiod},
          given={Rafael Mart{\'\i}n-Cuevas},
-         giveni={R\bibinitperiod\bibinitdelim M\bibinithyphendelim
-  C\bibinitperiod},
+         giveni={R\bibinitperiod\bibinitdelim M\bibinithyphendelim C\bibinitperiod},
       }}%
       {{hash=RM}{%
          family={Reuter},
@@ -2192,8 +2189,7 @@
          family={Toural},
          familyi={T\bibinitperiod},
          given={Juan Luis\bibnamedelima S{\'a}nchez},
-         giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim
-  S\bibinitperiod},
+         giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim S\bibinitperiod},
       }}%
       {{hash=TK}{%
          family={Trabing},
@@ -2655,7 +2651,7 @@
       }}%
     }
     \strng{namehash}{AMS+1}
-  \strng{fullhash}{AMSAHAARAGAMAIYAGATAMASAEAAAAAAACBABSBWBABPBABGBGSBLBHYBDBDBABPBLSBCBSBSBSBSBBSBNBFBDBACFCPCLCJCGCACICACCFCECJCCRCFCRCJMCSCCCCCCCRCRCJCFCAJCAWCSCBJCCCGADDNDSDTEDANDJDMDMDARDFDADADMDDDJDEMDEDEDKDIESKEEEGEAEPEDEAEMFDFFPMFSFDFAHFRFAFAFBGMGJGBGGCGJMGAGLGTGSGTGLGAGAGMJGPGSdlGJGIGDGDGWGJAGNGJMHMHIHIHOCHFHAHVHJHLHSHHHCHSHWHJHRIHITIKIIRITJAJAAJWJMJKJSJSJJJJKTKAKNKJKBKAKAKPKJKSKVKSKYKAKRKVKKKPKGLRLELRLJLJLSLCLGLJLDLPMYMSMKMAMMEMJMMJMMMKMDMPMDMAMFMDMMMCMDMDMSMDMCMTMMMAMAMRMZMAMNMAMGMMDMRMNMDMSMMMRMPMJNDNK}
+    \strng{fullhash}{AMSAHAARAGAMAIYAGATAMASAEAAAAAAACBABSBWBABPBABGBGSBLBHYBDBDBABPBLSBCBSBSBSBSBBSBNBFBDBACFCPCLCJCGCACICACCFCECJCCRCFCRCJMCSCCCCCCCRCRCJCFCAJCAWCSCBJCCCGADDNDSDTEDANDJDMDMDARDFDADADMDDDJDEMDEDEDKDIESKEEEGEAEPEDEAEMFDFFPMFSFDFAHFRFAFAFBGMGJGBGGCGJMGAGLGTGSGTGLGAGAGMJGPGSdlGJGIGDGDGWGJAGNGJMHMHIHIHOCHFHAHVHJHLHSHHHCHSHWHJHRIHITIKIIRITJAJAAJWJMJKJSJSJJJJKTKAKNKJKBKAKAKPKJKSKVKSKYKAKRKVKKKPKGLRLELRLJLJLSLCLGLJLDLPMYMSMKMAMMEMJMMJMMMKMDMPMDMAMFMDMMMCMDMDMSMDMCMTMMMAMAMRMZMAMNMAMGMMDMRMNMDMSMMMRMPMJNDNK}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \verb{doi}
@@ -2732,18 +2728,22 @@
   \endentry
 
   \entry{cloning}{article}{}
-    \name{author}{1}{}{%
-      {{hash=ZWKWWH}{%
+    \name{author}{2}{}{%
+      {{hash=WWK}{%
+         family={Wootters},
+         familyi={W\bibinitperiod},
+         given={W.\bibnamedelima K.},
+         giveni={W\bibinitperiod\bibinitdelim K\bibinitperiod},
+      }}%
+      {{hash=ZWH}{%
          family={Zurek},
          familyi={Z\bibinitperiod},
-         given={W.\bibnamedelima K. Wootters & W.\bibnamedelima H.},
-         giveni={W\bibinitperiod\bibinitdelim K\bibinitperiod\bibinitdelim
-  W\bibinitperiod\bibinitdelim \bibinitperiod\bibinitdelim
-  W\bibinitperiod\bibinitdelim H\bibinitperiod},
+         given={W.\bibnamedelima H.},
+         giveni={W\bibinitperiod\bibinitdelim H\bibinitperiod},
       }}%
     }
-    \strng{namehash}{ZWKWWH1}
-    \strng{fullhash}{ZWKWWH1}
+    \strng{namehash}{WWKZWH1}
+    \strng{fullhash}{WWKZWH1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \verb{doi}
@@ -2801,8 +2801,7 @@
     \verb{doi}
     \verb 10.3254/1-58603-660-2-1
     \endverb
-    \field{title}{A Tutorial on Quantum Error Correction A Tutorial on Quantum
-  Error Correction 2}
+    \field{title}{A Tutorial on Quantum Error Correction A Tutorial on Quantum Error Correction 2}
     \field{volume}{162}
     \field{month}{01}
     \field{year}{2006}
@@ -2824,7 +2823,7 @@
     \strng{fullhash}{GD1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
-  \field{howpublished}{\url{https://www2.perimeterinstitute.ca/personal/dgottesman/QECC2007/}}
+    \field{howpublished}{\url{https://www2.perimeterinstitute.ca/personal/dgottesman/QECC2007/}}
     \field{title}{Quantum Error Correction, Lecture notes}
     \field{year}{2007}
   \endentry
@@ -2889,8 +2888,7 @@
     \verb{eprint}
     \verb 0904.2557
     \endverb
-    \field{title}{An Introduction to Quantum Error Correction and
-  Fault-Tolerant Quantum Computation}
+    \field{title}{An Introduction to Quantum Error Correction and Fault-Tolerant Quantum Computation}
     \field{eprinttype}{arXiv}
     \field{eprintclass}{quant-ph}
     \field{year}{2009}
@@ -2909,8 +2907,7 @@
     \strng{fullhash}{GD1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
-    \field{note}{For presentation see,
-  \url{https://www.youtube.com/watch?v=ltJ1jXQeDl8&t=5s}}
+    \field{note}{For presentation see, \url{https://www.youtube.com/watch?v=ltJ1jXQeDl8&t=5s}}
     \field{title}{Canadian Summer School on Quantum Information}
     \field{year}{2012}
   \endentry
@@ -2972,14 +2969,11 @@
     \name{author}{1}{}{%
       {{hash=PBWDMSDKY}{%
          family={Prof. Birgitta\bibnamedelima Whaley},
-         familyi={P\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim
-  W\bibinitperiod},
+         familyi={P\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim W\bibinitperiod},
          suffix={Dr. Kevin\bibnamedelima Young},
-         suffixi={D\bibinitperiod\bibinitdelim K\bibinitperiod\bibinitdelim
-  Y\bibinitperiod},
+         suffixi={D\bibinitperiod\bibinitdelim K\bibinitperiod\bibinitdelim Y\bibinitperiod},
          given={Dr. Mohan\bibnamedelima Sarovar},
-         giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim
-  S\bibinitperiod},
+         giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim S\bibinitperiod},
       }}%
     }
     \list{language}{1}{%
@@ -2989,10 +2983,8 @@
     \strng{fullhash}{PBWDKYDMS1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
-    \field{note}{Lectures see:
-  \url{https://inst.eecs.berkeley.edu/~cs191/fa14/}}
-    \field{title}{Chem/CS/Phys191: Qubits, Quantum Mechanics, and Computers -
-  Curse}
+    \field{note}{Lectures see: \url{https://inst.eecs.berkeley.edu/~cs191/fa14/}}
+    \field{title}{Chem/CS/Phys191: Qubits, Quantum Mechanics, and Computers - Curse}
     \verb{url}
     \verb https://inst.eecs.berkeley.edu/~cs191/fa14/
     \endverb
@@ -3049,8 +3041,7 @@
     \verb{doi}
     \verb 10.3929/ethz-a-007594594
     \endverb
-    \field{title}{Understanding topological quantum error-correction codes
-  using classical spin models}
+    \field{title}{Understanding topological quantum error-correction codes using classical spin models}
     \verb{url}
     \verb https://www.research-collection.ethz.ch/handle/20.500.11850/64486
     \endverb
